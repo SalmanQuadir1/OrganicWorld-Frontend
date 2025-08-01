@@ -164,6 +164,7 @@ import SellerInventory from "./pages/seller/Inventory";
 import SellerOrders from "./pages/seller/Orders";
 import SellerProfile from "./pages/seller/Profile";
 import { toastOptions } from "./utils/Constants";
+import CreateSubCategory from "./pages/admin/SubCategory/CreateSubCategory";
 
 
 // Public Layout for normal customer pages
@@ -276,7 +277,16 @@ const App = () => {
             </PrivateRoute>
           }
         />
-
+        <Route
+          path="/admin/subcategory/create"
+          element={
+            <PrivateRoute requiredRole="ADMIN">
+              <AdminLayout>
+                <CreateSubCategory />
+              </AdminLayout>
+            </PrivateRoute>
+          }
+        />
         {/* -------------------- SELLER ROUTES -------------------- */}
         <Route
           path="/seller/dashboard"

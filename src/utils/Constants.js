@@ -7,6 +7,8 @@ export const createCategory = `${baseUrl}/api/categories`;
 export const getCategories = `${baseUrl}/api/categories`;
 export const delCategory = `${baseUrl}/api/categories`;
 export const createBrand = `${baseUrl}/api/brands`;
+export const createSubCategoryEndpoint = `${baseUrl}/api/subcategories`;
+
 
 
 
