@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Inter", sans-serif;
+}
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.animate-marquee {
+  display: inline-flex;
+  min-width: 100%;
+  animation: marquee 15s linear infinite;
+}
+.tag-shape {
+  position: relative;
+  clip-path: polygon(
+    0 0,
+    /* top left */ 85% 0,
+    /* top right slant start */ 100% 50%,
+    /* right mid point (triangle tip) */ 85% 100%,
+    /* bottom right slant end */ 0 100% /* bottom left */
+  );
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-in-up {
+  animation: fadeIn 0.2s ease-out forwards;
+}
